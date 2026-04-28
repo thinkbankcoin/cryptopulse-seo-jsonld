@@ -1,0 +1,38 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cryptocurrency Market Data — Live Prices & Charts",
+    "description": "Track real-time cryptocurrency prices, market cap, 24h volume, top gainers and losers. Comprehensive market data powered by CryptoPulse.",
+    "url": "https://www.cryptopulse.top/market",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CryptoPulse",
+      "url": "https://www.cryptopulse.top"
+    },
+    "about": [
+      { "@type": "Thing", "name": "Cryptocurrency Market" },
+      { "@type": "Thing", "name": "Bitcoin Price" },
+      { "@type": "Thing", "name": "Market Capitalization" },
+      { "@type": "Thing", "name": "Trading Volume" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.cryptopulse.top"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Market",
+        "item": "https://www.cryptopulse.top/market"
+      }
+    ]
+  }
+]

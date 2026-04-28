@@ -1,0 +1,33 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy — CryptoPulse",
+    "description": "Read CryptoPulse's Privacy Policy to understand how we collect, use, and protect your personal information. Your data security is our priority.",
+    "url": "https://www.cryptopulse.top/privacy",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CryptoPulse",
+      "url": "https://www.cryptopulse.top"
+    },
+    "dateModified": "2025-01-01"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.cryptopulse.top"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy Policy",
+        "item": "https://www.cryptopulse.top/privacy"
+      }
+    ]
+  }
+]

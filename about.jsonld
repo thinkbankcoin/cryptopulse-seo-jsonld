@@ -1,0 +1,38 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About CryptoPulse — Web3 SocialFi Platform",
+    "description": "Learn about CryptoPulse, a global Web3 SocialFi platform connecting creators and communities through market insights, AI tools, and a token reward system.",
+    "url": "https://www.cryptopulse.top/about",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CryptoPulse",
+      "url": "https://www.cryptopulse.top"
+    },
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "CryptoPulse",
+      "url": "https://www.cryptopulse.top",
+      "description": "CryptoPulse is a Web3 SocialFi platform that empowers users to create content, engage with crypto communities, and earn rewards in a decentralized ecosystem."
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.cryptopulse.top"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://www.cryptopulse.top/about"
+      }
+    ]
+  }
+]

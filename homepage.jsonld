@@ -1,0 +1,53 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CryptoPulse",
+    "url": "https://www.cryptopulse.top",
+    "logo": "https://www.cryptopulse.top/favicon.ico",
+    "description": "CryptoPulse is a Web3 SocialFi platform connecting creators and communities through decentralized social, content creation, trading, and rewards.",
+    "foundingDate": "2025",
+    "sameAs": [
+      "https://t.me/CryptoPulse",
+      "https://x.com/CryptoPulse",
+      "https://discord.gg/CryptoPulse",
+      "https://youtube.com/@CryptoPulse"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "url": "https://www.cryptopulse.top/contact"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "CryptoPulse",
+    "url": "https://www.cryptopulse.top",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.cryptopulse.top/market?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CryptoPulse App",
+    "operatingSystem": "Android, iOS",
+    "applicationCategory": "FinanceApplication",
+    "description": "Download CryptoPulse to access real-time crypto market data, Web3 news, social trading, and earn rewards for content creation.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.5",
+      "ratingCount": "1000",
+      "bestRating": "5",
+      "worstRating": "1"
+    }
+  }
+]

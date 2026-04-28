@@ -1,0 +1,39 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Latest Crypto & Web3 News",
+    "description": "Stay updated with today's headlines in crypto, blockchain, Bitcoin, DeFi, and the Web3 ecosystem. Curated news from CryptoPulse.",
+    "url": "https://www.cryptopulse.top/news",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CryptoPulse",
+      "url": "https://www.cryptopulse.top"
+    },
+    "about": [
+      { "@type": "Thing", "name": "Bitcoin" },
+      { "@type": "Thing", "name": "Web3" },
+      { "@type": "Thing", "name": "Cryptocurrency" },
+      { "@type": "Thing", "name": "DeFi" },
+      { "@type": "Thing", "name": "Blockchain" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.cryptopulse.top"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "News",
+        "item": "https://www.cryptopulse.top/news"
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact CryptoPulse",
+    "description": "Get in touch with the CryptoPulse team. Subscribe to updates, submit inquiries, or connect with us on social media.",
+    "url": "https://www.cryptopulse.top/contact",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "CryptoPulse",
+      "url": "https://www.cryptopulse.top"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.cryptopulse.top"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contact",
+        "item": "https://www.cryptopulse.top/contact"
+      }
+    ]
+  }
+]
